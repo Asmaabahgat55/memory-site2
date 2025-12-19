@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ذكرياتنا الجميلة ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hearts-container"></div>
+  <header>
+    <h2>ذكرياتنا الجميلة ❤️</h2>
+  </header>
+
+  <main class="memories-container scroll-vertical">
+    <!-- 5 صور -->
+    <section class="memory-frame">
+      <div class="img-wrapper">
+        <img src="photo1.png" alt="فاكر اليوم ده">
+      </div>
+      <p class="memory-title">فاكره اليوم ده</p>
+    </section>
+
+    <section class="memory-frame">
+      <div class="img-wrapper">
+        <img src="photo2.png" alt="أحلى حد">
+      </div>
+      <p class="memory-title">أحلى حد</p>
+    </section>
+
+    <section class="memory-frame">
+      <div class="img-wrapper">
+        <img src="photo3.png" alt="لحظة جميلة">
+      </div>
+      <p class="memory-title">لحظة جميلة</p>
+    </section>
+
+    <section class="memory-frame">
+      <div class="img-wrapper">
+        <img src="photo_2025-12-12_23-25-39.jpg" alt="ذكرياتنا">
+      </div>
+      <p class="memory-title">ذكرياتنا</p>
+    </section>
+
+    <section class="memory-frame">
+      <div class="img-wrapper">
+        <img src="a.jpg" alt="أجمل يوم">
+      </div>
+      <p class="memory-title">أجمل يوم</p>
+    </section>
+
+    <!-- فيديو واحد بحجمه الطبيعي داخل فريم مع scroll -->
+    <section class="memory-frame">
+      <div class="img-wrapper video-wrapper">
+        <video controls>
+          <source src="video1.mp4" type="video/mp4">
+          متصفحك لا يدعم عرض الفيديو.
+        </video>
+      </div>
+      <p class="memory-title">فيديو جميل</p>
+    </section>
+
+    <!-- زر الانتقال لصفحة الرسائل -->
+    <section class="memory-frame final-frame">
+      <button onclick="goToMessage()">Secret Message</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

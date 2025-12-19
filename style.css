@@ -1,0 +1,235 @@
+/* ===== عام لكل الصفحات ===== */
+body {
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffc0cb;
+    color: #333;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+button {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* ===== صفحة تسجيل الدخول ===== */
+.login-container {
+    margin-top: 50px;
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    width: 90%;
+    max-width: 400px;
+    margin-inline: auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    position: relative;
+}
+
+.animated-title {
+    font-size: 28px;
+    color: #ff497d;
+    animation: pulse 1.5s infinite;
+}
+
+.gift {
+    font-size: 80px;
+    animation: jump 1s infinite alternate;
+    display: inline-block;
+    margin: 20px;
+}
+
+.heart-large {
+    position: absolute;
+    top: 50px;
+    right: 50px;
+    font-size: 80px;
+    animation: float-heart 2s infinite alternate;
+    opacity: 0.7;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.login-container input {
+    width: 85%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #ff6fa3;
+    font-size: 16px;
+}
+
+.login-container button {
+    background: #ff6fa3;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+.login-container button:hover {
+    background: #ff497d;
+    transform: scale(1.05);
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+@keyframes jump {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-20px) rotate(-10deg); }
+    100% { transform: translateY(0); }
+}
+
+@keyframes float-heart {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-30px); }
+    100% { transform: translateY(0); }
+}
+
+/* ===== Memories page ===== */
+.memories-container.scroll-vertical {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-height: 80vh;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+.memory-frame {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    width: 360px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.img-wrapper {
+    width: 320px;
+    height: 200px;
+    overflow: hidden; /* الصور مقصوصة */
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* فيديو داخل فريم مع scroll إذا الفيديو أكبر */
+.video-wrapper {
+    overflow: auto;
+    background-color: #fff0f5;
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid #ff6fa3;
+}
+
+.video-wrapper video {
+    width: auto;        /* الحجم الطبيعي */
+    height: auto;
+    max-width: 100%;
+    max-height: 400px;  /* أقصى ارتفاع */
+    display: block;
+    margin: 0 auto;
+}
+
+.memory-title {
+    font-weight: bold;
+    margin-top: 8px;
+    color: #ff497d;
+}
+
+.final-frame button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 12px;
+    border: none;
+    background: #ff6fa3;
+    color: white;
+}
+
+.final-frame button:hover {
+    background: #ff497d;
+    transform: scale(1.05);
+}
+
+/* ===== Hearts background in memories ===== */
+#hearts-container {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+    bottom: -10px;
+    color: #ff6fa3;
+    font-size: 20px;
+    opacity: 0.8;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0) scale(1); opacity:1; }
+    100% { transform: translateY(-100vh) scale(1.5); opacity:0; }
+}
+
+/* ===== Message page ===== */
+.message-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    gap: 30px;
+}
+
+#message-text {
+    font-size: 50px;
+    font-weight: bold;
+    color: #ff497d;
+    transition: 0.3s;
+}
+
+.back-button {
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 15px;
+    border: none;
+    background: #ff6fa3;
+    color: white;
+}
+
+.back-button:hover {
+    background: #ff497d;
+    transform: scale(1.05);
+}
+
+#heart-large {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    font-size: 150px;
+    transform: translate(-50%, -50%);
+    animation: float-heart 2s infinite alternate;
+    opacity: 0.7;
+}
